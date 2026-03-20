@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+requests
+python-dotenv
+
+# Uses Ollama (free local AI)
+# Install Ollama: https://ollama.com
+# Then run: ollama run llama3.2
